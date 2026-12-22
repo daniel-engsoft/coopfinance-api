@@ -1,0 +1,119 @@
+
+# CoopFinance API
+
+API REST para gerenciamento financeiro pessoal, desenvolvida como projeto de portfólio utilizando Node.js, TypeScript e Express.
+
+> Status: Em desenvolvimento.
+
+## Sobre o projeto
+
+O CoopFinance é uma aplicação fictícia de gestão financeira, criada com o objetivo de aplicar conhecimentos de engenharia de software no desenvolvimento de uma API REST.
+
+A proposta é permitir que usuários organizem suas contas, receitas, despesas e movimentações financeiras.
+
+O projeto possui finalidade educacional e não realiza operações bancárias reais.
+
+## Tecnologias
+
+- Node.js
+- TypeScript
+- Express 5
+- TSX
+- npm
+- Git
+
+## Funcionalidades implementadas
+
+- [x] Inicialização do servidor HTTP.
+- [x] Endpoint de verificação de disponibilidade (`GET /api/health`).
+- [ ] Cadastro e autenticação de usuários.
+- [ ] Gerenciamento de contas financeiras.
+- [ ] Cadastro de receitas e despesas.
+- [ ] Gerenciamento de categorias.
+- [ ] Consulta e filtragem de transações.
+- [ ] Relatórios financeiros.
+
+## Requisitos
+
+- Node.js 26.13.1 ou compatível com a configuração do projeto.
+- npm.
+- Git.
+
+## Instalação
+
+Clone o repositório e acesse sua pasta:
+
+```bash
+git clone <URL_DO_REPOSITORIO>
+cd coopfinance-api
+```
+
+Instale as dependências:
+
+```bash
+npm ci
+```
+
+## Executando em desenvolvimento
+
+```bash
+npm run dev
+```
+
+O servidor será iniciado na porta 3000 por padrão.
+
+## Verificações
+
+Verificar os tipos:
+
+```bash
+npm run typecheck
+```
+
+Compilar o projeto:
+
+```bash
+npm run build
+```
+
+Executar a versão compilada:
+
+```bash
+npm start
+```
+
+## Endpoints disponíveis
+
+| Método | Endpoint | Descrição |
+|---|---|---|
+| GET | /api/health | Verifica a disponibilidade da API |
+
+### Exemplo de resposta
+
+```json
+{
+  "status": "success",
+  "message": "CoopFinance API is running!"
+}
+```
+
+## Documentação técnica
+
+A documentação complementar está disponível na pasta `docs/`.
+
+- `PROJECT_LOG.md`: histórico de desenvolvimento.
+- `decisions/`: decisões arquiteturais do projeto.
+
+## Objetivos do projeto
+
+- Aplicar boas práticas de engenharia de software.
+- Desenvolver uma API REST organizada e escalável.
+- Implementar autenticação e segurança.
+- Trabalhar com banco de dados relacional.
+- Desenvolver testes automatizados.
+- Aplicar versionamento com Git.
+- Documentar decisões e funcionalidades.
+
+## Autor
+
+Desenvolvido como projeto de portfólio para demonstrar conhecimentos em desenvolvimento de software.
