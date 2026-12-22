@@ -94,3 +94,63 @@ Preparar o ambiente de desenvolvimento e implementar o primeiro servidor HTTP da
 - Implementar organização de rotas.
 - Configurar testes automatizados.
 - Preparar documentação dos endpoints.
+
+---
+
+## Marco 02 — Configuração do Git e publicação no GitHub
+
+**Data:** 21/12/2026
+
+**Status:** Concluído.
+
+### Objetivo
+
+Configurar o controle de versão do projeto e publicar o repositório no GitHub.
+
+### Implementações realizadas
+
+1. Inicialização do repositório Git local.
+2. Criação da branch principal `main`.
+3. Configuração da identidade do desenvolvedor.
+4. Configuração de e-mail privado para os commits deste projeto.
+5. Criação do arquivo `.gitignore`.
+6. Configuração do repositório remoto `origin`.
+7. Criação do primeiro commit.
+8. Publicação da branch principal no GitHub.
+
+### Convenções adotadas
+
+Utilização de Conventional Commits para padronizar as mensagens de commit.
+
+Exemplo:
+
+`feat: initialize CoopFinance API with health endpoint`
+
+### Validações realizadas
+
+| Verificação | Resultado |
+|---|---|
+| Inicialização do Git | Aprovado |
+| Configuração do usuário | Aprovado |
+| Arquivos ignorados | Aprovado |
+| Primeiro commit | Aprovado |
+| Publicação no GitHub | Aprovado |
+| Sincronização das branches | Aprovado |
+| Working tree clean | Aprovado |
+
+### Primeiro commit
+
+- Hash curto: `f2d8493`
+- Branch: `main`
+- Repositório remoto: `origin`
+
+### Aprendizados
+
+- Diferença entre Git e GitHub.
+- Funcionamento da staging area.
+- Criação e gerenciamento de commits.
+- Configuração de branches.
+- Utilização de repositórios remotos.
+- Publicação de código através de git push.
+- Importância do arquivo `.gitignore`.
+- Organização do histórico de desenvolvimento.
