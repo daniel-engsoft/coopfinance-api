@@ -214,3 +214,60 @@ GET /api/health:
 - Expandir a cobertura de testes.
 - Organizar as rotas.
 - Implementar tratamento centralizado de erros.
+
+---
+
+## Marco 04 — Modularização de rotas e tratamento de erros
+
+**Data:** 21/12/2026
+
+**Status:** Concluído.
+
+### Objetivo
+
+Melhorar a organização arquitetural da API e implementar tratamento centralizado de erros.
+
+### Implementações realizadas
+
+1. Criação da pasta routes.
+2. Criação de health.routes.ts.
+3. Criação da pasta middlewares.
+4. Implementação de not-found.middleware.ts.
+5. Implementação de error.middleware.ts.
+6. Refatoração de app.ts.
+7. Separação entre registro de rotas e configuração principal.
+
+### Comportamentos implementados
+
+- HTTP 200 para a rota de saúde.
+- HTTP 404 para rotas inexistentes.
+- HTTP 500 para erros inesperados.
+- Padronização de respostas JSON.
+- Proteção contra exposição de detalhes internos.
+
+### Testes automatizados
+
+| Cenário | Resultado |
+|---|---|
+| GET /api/health | Aprovado |
+| GET /api/unknown | Aprovado |
+| Erro interno HTTP 500 | Aprovado |
+| Typecheck | Aprovado |
+| Build | Aprovado |
+
+### Aprendizados
+
+- Utilização do Express Router.
+- Organização modular de rotas.
+- Funcionamento de middlewares.
+- Tratamento centralizado de exceções.
+- Diferenças entre erros HTTP 4xx e 5xx.
+- Testes de integração HTTP.
+- Proteção de informações internas.
+
+### Próximas atividades
+
+- Implementar validação de dados com Zod.
+- Estruturar controllers e services.
+- Evoluir o tratamento de erros.
+- Desenvolver os primeiros módulos de negócio.

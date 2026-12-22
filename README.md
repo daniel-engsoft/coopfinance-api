@@ -25,7 +25,11 @@ O projeto possui finalidade educacional e não realiza operações bancárias re
 ## Funcionalidades implementadas
 
 - [x] Inicialização do servidor HTTP.
-- [x] Endpoint de verificação de disponibilidade (`GET /api/health`).
+- [x] Endpoint de verificação de disponibilidade.
+- [x] Organização modular de rotas com Express Router.
+- [x] Middleware para rotas inexistentes (404).
+- [x] Tratamento centralizado de erros (500).
+- [x] Testes automatizados com Vitest e Supertest.
 - [ ] Cadastro e autenticação de usuários.
 - [ ] Gerenciamento de contas financeiras.
 - [ ] Cadastro de receitas e despesas.
@@ -143,3 +147,20 @@ npm run build
 ## Estrutura de testes
 
 Os testes estão organizados na pasta `tests/`, separados do código de produção localizado em `src/`.
+
+## Arquitetura inicial
+
+```text
+src/
+├── middlewares/
+│   ├── error.middleware.ts
+│   └── not-found.middleware.ts
+│
+├── routes/
+│   └── health.routes.ts
+│
+├── app.ts
+└── server.ts
+
+tests/
+└── app.test.ts
