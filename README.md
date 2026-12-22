@@ -117,3 +117,29 @@ A documentação complementar está disponível na pasta `docs/`.
 ## Autor
 
 Desenvolvido como projeto de portfólio para demonstrar conhecimentos em desenvolvimento de software.
+
+## Testes e qualidade
+
+O projeto utiliza Vitest e Supertest para testes automatizados e validação de endpoints HTTP.
+
+Executar os testes:
+
+```bash
+npm test
+```
+
+Verificar os tipos TypeScript, incluindo os testes:
+
+```bash
+npm run typecheck
+```
+
+Compilar a aplicação:
+
+```bash
+npm run build
+```
+
+## Estrutura de testes
+
+Os testes estão organizados na pasta `tests/`, separados do código de produção localizado em `src/`.

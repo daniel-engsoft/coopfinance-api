@@ -154,3 +154,63 @@ Exemplo:
 - Publicação de código através de git push.
 - Importância do arquivo `.gitignore`.
 - Organização do histórico de desenvolvimento.
+
+---
+
+## Marco 03 — Implementação dos primeiros testes automatizados
+
+**Data:** 21/12/2026
+
+**Status:** Concluído.
+
+### Objetivo
+
+Estabelecer a infraestrutura inicial de testes automatizados do CoopFinance API.
+
+### Tecnologias utilizadas
+
+- Vitest 5.1.2
+- Supertest 7.3.2
+- @types/supertest 7.2.1
+- TypeScript 7.0.2
+
+### Implementações realizadas
+
+1. Instalação das ferramentas de testes.
+2. Criação da pasta tests.
+3. Implementação de tests/app.test.ts.
+4. Criação de tsconfig.test.json.
+5. Configuração do script npm test.
+6. Atualização do script typecheck.
+7. Separação entre compilação de produção e verificação dos testes.
+
+### Testes implementados
+
+GET /api/health:
+
+- Verificação do status HTTP.
+- Verificação do Content-Type.
+- Verificação do conteúdo JSON.
+
+### Resultados
+
+| Verificação | Resultado |
+|---|---|
+| Testes automatizados | 1 aprovado |
+| Typecheck | Aprovado |
+| Build | Aprovado |
+
+### Aprendizados
+
+- Conceitos de testes automatizados.
+- Testes de integração HTTP.
+- Utilização de assertions.
+- Separação entre testes e código de produção.
+- Verificação de tipos em arquivos de teste.
+- Importância dos testes de regressão.
+
+### Próximos objetivos
+
+- Expandir a cobertura de testes.
+- Organizar as rotas.
+- Implementar tratamento centralizado de erros.
