@@ -21,6 +21,7 @@ O projeto possui finalidade educacional e não realiza operações bancárias re
 - TSX
 - npm
 - Git
+- Zod
 
 ## Funcionalidades implementadas
 
@@ -30,6 +31,9 @@ O projeto possui finalidade educacional e não realiza operações bancárias re
 - [x] Middleware para rotas inexistentes (404).
 - [x] Tratamento centralizado de erros (500).
 - [x] Testes automatizados com Vitest e Supertest.
+- [x] Infraestrutura de validação de dados com Zod.
+- [x] Middleware reutilizável de validação.
+- [x] Tratamento padronizado de erros de validação.
 - [ ] Cadastro e autenticação de usuários.
 - [ ] Gerenciamento de contas financeiras.
 - [ ] Cadastro de receitas e despesas.

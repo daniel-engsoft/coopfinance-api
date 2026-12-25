@@ -271,3 +271,62 @@ Melhorar a organização arquitetural da API e implementar tratamento centraliza
 - Estruturar controllers e services.
 - Evoluir o tratamento de erros.
 - Desenvolver os primeiros módulos de negócio.
+
+---
+
+## Marco 05 — Infraestrutura de validação com Zod
+
+**Data:** 25/12/2026
+
+**Status:** Concluído.
+
+### Objetivo
+
+Implementar uma infraestrutura reutilizável para validação dos dados recebidos pela API.
+
+### Tecnologias
+
+- Zod
+- TypeScript
+- Express
+- Vitest
+- Supertest
+
+### Implementações realizadas
+
+1. Instalação do Zod como dependência de produção.
+2. Criação de validate.middleware.ts.
+3. Implementação de validação utilizando safeParse().
+4. Integração dos erros Zod ao error.middleware.ts.
+5. Padronização das respostas HTTP 400.
+6. Criação de testes isolados para validação.
+
+### Testes implementados
+
+- Validação de dados corretos.
+- Normalização utilizando trim().
+- Rejeição de dados inválidos.
+- Verificação do status HTTP 400.
+- Verificação da estrutura de erros.
+
+### Resultados
+
+- 5 testes automatizados aprovados.
+- Typecheck aprovado.
+- Build de produção aprovado.
+
+### Aprendizados
+
+- Diferença entre validação estática e validação em tempo de execução.
+- Criação de schemas.
+- Funcionamento do safeParse().
+- Inferência de tipos.
+- Middleware reutilizável.
+- Tratamento centralizado de erros de validação.
+
+### Próximos objetivos
+
+- Criar o primeiro módulo de negócio.
+- Introduzir Controllers e Services.
+- Integrar os schemas Zod aos endpoints reais.
+- Implementar persistência de dados.
