@@ -330,3 +330,63 @@ Implementar uma infraestrutura reutilizável para validação dos dados recebido
 - Introduzir Controllers e Services.
 - Integrar os schemas Zod aos endpoints reais.
 - Implementar persistência de dados.
+
+---
+
+## Marco 06 — Primeiro módulo de negócio: categorias financeiras
+
+**Data:** 25/12/2026
+
+**Status:** Implementado e testado.
+
+### Funcionalidades
+
+- Cadastro de categorias.
+- Listagem de categorias.
+- Classificação entre receitas e despesas.
+- Prevenção de categorias duplicadas.
+
+### Arquitetura implementada
+
+- Category Domain.
+- Category Schema.
+- Category Repository.
+- InMemoryCategoryRepository.
+- Category Service.
+- Category Controller.
+- Category Routes.
+
+### Regras de negócio
+
+- Nome obrigatório entre 3 e 40 caracteres.
+- Tipos INCOME e EXPENSE.
+- Normalização dos nomes.
+- Prevenção de duplicidade por nome e tipo.
+
+### Endpoints
+
+- POST /api/categories.
+- GET /api/categories.
+
+### Infraestrutura
+
+- Application Factory com createApp().
+- Injeção de dependências.
+- Repositório temporário em memória.
+
+### Qualidade
+
+- 21 testes automatizados aprovados.
+- Typecheck aprovado.
+- Build aprovado.
+- Testes manuais dos endpoints.
+
+### Limitações conhecidas
+
+Os dados são armazenados em memória e não permanecem disponíveis após o reinício do servidor.
+
+### Próximos objetivos
+
+- Implementar consulta individual.
+- Implementar atualização e exclusão.
+- Introduzir persistência PostgreSQL.

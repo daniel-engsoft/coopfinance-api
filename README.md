@@ -34,6 +34,11 @@ O projeto possui finalidade educacional e não realiza operações bancárias re
 - [x] Infraestrutura de validação de dados com Zod.
 - [x] Middleware reutilizável de validação.
 - [x] Tratamento padronizado de erros de validação.
+- [x] Cadastro de categorias financeiras.
+- [x] Listagem de categorias.
+- [x] Classificação entre receitas e despesas.
+- [x] Prevenção de categorias duplicadas.
+- [x] Arquitetura em camadas.
 - [ ] Cadastro e autenticação de usuários.
 - [ ] Gerenciamento de contas financeiras.
 - [ ] Cadastro de receitas e despesas.
@@ -94,7 +99,11 @@ npm start
 
 | Método | Endpoint | Descrição |
 |---|---|---|
-| GET | /api/health | Verifica a disponibilidade da API |
+| POST | /api/categories | Cadastrar categoria |
+| GET | /api/categories | Listar categorias |
+> Atualmente, o módulo de categorias utiliza armazenamento
+> temporário em memória. A integração com PostgreSQL
+> será implementada em uma etapa posterior.
 
 ### Exemplo de resposta
 
